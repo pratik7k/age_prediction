@@ -1,0 +1,237 @@
+.prediction-result {
+  margin-top: 2.5rem;
+  padding-top: 2.5rem;
+  border-top: 2px solid #e0e7ef;
+}
+
+.prediction-result h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+  color: #0d47a1;
+  font-size: 1.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.demo-notice {
+  background: #fff8e1;
+  border: 1px solid #ffb300;
+  border-left: 4px solid #ff8f00;
+  border-radius: 6px;
+  padding: 1rem;
+  margin-bottom: 1.5rem;
+  font-size: 0.95rem;
+  color: #e65100;
+}
+
+.result-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.2rem;
+  margin-bottom: 1.5rem;
+}
+
+.result-card {
+  background: #f8fafb;
+  border-radius: 8px;
+  padding: 1.5rem;
+  border: 1px solid #dce4ec;
+  transition: all 0.2s ease;
+}
+
+.result-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  border-color: #4a90e2;
+}
+
+.result-card.main-result {
+  background: linear-gradient(135deg, #1e88e5 0%, #1565c0 100%);
+  color: white;
+  grid-column: 1 / -1;
+  border: none;
+}
+
+.result-content {
+  width: 100%;
+}
+
+.result-content h3 {
+  font-size: 0.85rem;
+  margin-bottom: 0.8rem;
+  opacity: 0.9;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-weight: 600;
+}
+
+.main-result h3 {
+  color: rgba(255, 255, 255, 0.95);
+}
+
+.result-value {
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin-bottom: 0.3rem;
+  color: #37474f;
+}
+
+.result-value.primary {
+  font-size: 2.2rem;
+  color: white;
+}
+
+.result-subvalue {
+  font-size: 0.9rem;
+  opacity: 0.8;
+  color: #607d8b;
+}
+
+.main-result .result-subvalue {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.comparison-section {
+  margin-top: 2rem;
+  padding: 2rem;
+  background: #f0f7ff;
+  border-radius: 8px;
+  border: 1px solid #4a90e2;
+}
+
+.comparison-section h3 {
+  text-align: center;
+  color: #0d47a1;
+  font-size: 1.4rem;
+  margin-bottom: 1.5rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.comparison-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.2rem;
+}
+
+.comparison-card {
+  background: white;
+  border-radius: 8px;
+  padding: 1.5rem;
+  border: 1px solid #dce4ec;
+  transition: all 0.2s ease;
+}
+
+.comparison-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.comparison-card.actual-age {
+  border-left: 4px solid #4a90e2;
+}
+
+.comparison-card.status-advanced {
+  border-left: 4px solid #ff9800;
+  background: #fff8f0;
+}
+
+.comparison-card.status-delayed {
+  border-left: 4px solid #2196f3;
+  background: #f0f7ff;
+}
+
+.comparison-card.status-similar {
+  border-left: 4px solid #4caf50;
+  background: #f1f8f4;
+}
+
+.comparison-card.interpretation-advanced {
+  border-left: 4px solid #f57c00;
+  background: #fff3e0;
+}
+
+.comparison-card.interpretation-delayed {
+  border-left: 4px solid #1976d2;
+  background: #e3f2fd;
+}
+
+.comparison-card.interpretation-similar {
+  border-left: 4px solid #388e3c;
+  background: #e8f5e9;
+}
+
+.comparison-content {
+  width: 100%;
+}
+
+.comparison-content h4 {
+  font-size: 0.85rem;
+  margin-bottom: 0.6rem;
+  color: #0d47a1;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-weight: 600;
+}
+
+.comparison-value {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #37474f;
+  margin-bottom: 0.3rem;
+}
+
+.comparison-subvalue {
+  font-size: 0.85rem;
+  color: #607d8b;
+}
+
+.comparison-interpretation {
+  font-size: 0.95rem;
+  color: #37474f;
+  line-height: 1.5;
+}
+
+.comparison-interpretation strong {
+  color: #0d47a1;
+  font-weight: 600;
+}
+
+.disclaimer {
+  background: #e3f2fd;
+  border: 1px solid #1e88e5;
+  border-left: 4px solid #0d47a1;
+  border-radius: 6px;
+  padding: 1.2rem;
+  font-size: 0.9rem;
+  color: #0d47a1;
+  margin-top: 2rem;
+  line-height: 1.6;
+}
+
+.disclaimer strong {
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .result-grid,
+  .comparison-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .result-card.main-result {
+    grid-column: 1;
+  }
+
+  .result-value.primary {
+    font-size: 2rem;
+  }
+
+  .comparison-section {
+    padding: 1.5rem;
+  }
+
+  .comparison-section h3 {
+    font-size: 1.2rem;
+  }
+}
